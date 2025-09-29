@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-i18n="ex.pageTitle">Начать с малого — Прими себя</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Навигация">
+      <a class="logo" href="index.html" data-i18n="site.title">Прими себя</a>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn" data-i18n="controls.home">Главная</a>
+
+        <select id="langSwitch" class="btn" aria-label="Выбор языка">
+          <option value="ru">RU</option>
+          <option value="pl">PL</option>
+        </select>
+
+        <button id="themeToggle" class="btn" aria-pressed="false" data-i18n="controls.theme">Сменить тему</button>
+      </div>
+    </nav>
+
+    <section class="hero" role="banner">
+      <h1 data-i18n="ex.title">Начать с малого</h1>
+      <p data-i18n="ex.subtitle">Один спокойный шаг — уже прогресс. Без спешки, без сравнений.</p>
+    </section>
+  </header>
+
+  <main>
+    <section class="section">
+      <h2 data-i18n="todo.title">Чек‑лист на сегодня</h2>
+      <ul id="todoList" class="list" aria-label="Чек-лист">
+        <li><label><input type="checkbox" data-key="breath"> <span data-i18n="todo.breath">Дыхание 3×3 — 5 кругов</span></label></li>
+        <li><label><input type="checkbox" data-key="fiveTouches"> <span data-i18n="todo.five">Найди 5 вещей, которых можно коснуться</span></label></li>
+        <li><label><input type="checkbox" data-key="kindWords"> <span data-i18n="todo.kind">Скажи себе 3 добрых слова</span></label></li>
+      </ul>
+      <div class="note-meta" data-i18n="todo.note">Чек‑лист сохраняется на устройстве.</div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="breath.title">Таймер дыхания</h2>
+      <div class="card" id="breathCard">
+        <p id="breathPhase" class="note-meta" data-i18n="breath.ready">Готов?</p>
+        <div class="actions">
+          <button id="startBreath" class="btn primary" data-i18n="breath.start">Старт</button>
+          <button id="stopBreath"  class="btn" data-i18n="breath.stop">Стоп</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="streak.title">Маленькие победы</h2>
+      <div class="card">
+        <p><strong data-i18n="streak.label">Серия дней:</strong> <span id="streak">0</span></p>
+        <div class="actions">
+          <button id="markToday" class="btn primary" data-i18n="streak.mark">Отметить сегодня</button>
+          <button id="resetStreak" class="btn" data-i18n="streak.reset">Сбросить</button>
+        </div>
+        <p class="note-meta" data-i18n="streak.note">Отмечай день, когда сделал что‑то маленькое для себя.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer">Сделано с любовью. Береги себя.</p>
+  </footer>
+
+  <!-- факты -->
+  <div class="fact-badges" aria-live="polite">
+    <div id="factMinus" class="fact fact--minus" role="status" aria-label="Сложности принятия себя"></div>
+    <div id="factPlus"  class="fact fact--plus"  role="status" aria-label="Плюсы принятия себя"></div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

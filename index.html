@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-i18n="site.title">Прими себя</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Главная навигация">
+      <a class="logo" href="index.html" data-i18n="site.title">Прими себя</a>
+
+      <div class="nav-actions">
+        <a href="exercises.html" class="btn primary" data-i18n="controls.start">Начать с малого</a>
+
+        <select id="langSwitch" class="btn" aria-label="Выбор языка">
+          <option value="ru">RU</option>
+          <option value="pl">PL</option>
+        </select>
+
+        <button id="themeToggle" class="btn" aria-pressed="false" data-i18n="controls.theme">Сменить тему</button>
+      </div>
+    </nav>
+
+    <section class="hero" role="banner">
+      <h1 data-i18n="hero.title">Ты — это уже достаточно</h1>
+      <p data-i18n="hero.subtitle">Иногда, чтобы справиться, достаточно просто быть.</p>
+      <p>
+        <a href="exercises.html" class="btn primary" data-i18n="controls.start">Начать с малого</a>
+        <a href="#stories" class="btn" data-i18n="controls.stories">Короткие истории</a>
+      </p>
+    </section>
+  </header>
+
+  <main>
+    <section id="stories" class="section">
+      <h2 data-i18n="stories.title">Короткие истории</h2>
+      <div class="cards">
+        <article class="card">
+          <h3 data-i18n="story.one.title">Прямо сюда</h3>
+          <p data-i18n="story.one.text">Ты уже достаточно — посмотри себе прямо в глаза и скажи это.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="story.two.title">Мягкая честность</h3>
+          <p data-i18n="story.two.text">Ты не обязан быть идеальным — настоящая форма не идеальна. Будь собой.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="exercises.title">Маленькие упражнения</h2>
+      <div class="cards">
+        <div class="card" data-i18n="exercise.breath">Вдохни на 4 счета, выдохни на 5 — повтори 5 кругов.</div>
+        <div class="card" data-i18n="exercise.five">Найди 5 вещей, которые ты можешь потрогать.</div>
+        <div class="card" data-i18n="exercise.kind">Скажи добрые вещи себе — вслух или про себя.</div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="notes.title">Анонимная заметка</h2>
+      <form id="noteForm" class="note-form" aria-label="Заметка себе">
+        <textarea id="noteInput" rows="3" data-i18n="notes.placeholder">Ты можешь написать заметку себе, и она останется только у тебя.</textarea>
+        <div class="actions">
+          <button type="submit" class="btn primary" data-i18n="notes.save">Сохранить</button>
+          <button type="button" id="clearNotes" class="btn" data-i18n="notes.clear">Очистить</button>
+        </div>
+      </form>
+
+      <div class="notes" id="noteList" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer">Сделано с любовью. Береги себя.</p>
+  </footer>
+
+  <!-- факты -->
+  <div class="fact-badges" aria-live="polite">
+    <div id="factMinus" class="fact fact--minus" role="status" aria-label="Сложности принятия себя"></div>
+    <div id="factPlus"  class="fact fact--plus"  role="status" aria-label="Плюсы принятия себя"></div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
